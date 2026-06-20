@@ -1,0 +1,3 @@
+.venv/
+__pycache__/
+dataset/*.csv"dataset/training.1600000.processed.noemoticon.csv" 
